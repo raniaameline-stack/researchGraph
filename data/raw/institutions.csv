@@ -1,0 +1,276 @@
+﻿id,name,country_code
+I95457486,"University of California, Berkeley",US
+I56590836,Monash University,AU
+I4210151833,Amsterdam UMC,NL
+I887064364,University of Amsterdam,NL
+I154526488,Inserm,FR
+I204730241,Université Paris Cité,FR
+I4387154308,Centre de Recherche Épidémiologie et Statistique,FR
+I120125038,Bond University,AU
+I4405291058,Institute for Evidence-Based Healthcare,AU
+I165951966,The University of Texas at San Antonio Health Science Center,US
+I153718931,University of Ottawa,CA
+I4405292432,Li Ka Shing Knowledge Institute,CA
+I98251732,McMaster University,CA
+I98635879,American University of Beirut,LB
+I165690674,Oregon Health & Science University,US
+I52099693,University of York,GB
+I4388482656,Ottawa Hospital Research Institute,CA
+I177969490,University of Southern Denmark,DK
+I2801498763,Odense University Hospital,DK
+I4210139775,Cochrane,DK
+I72054575,Cochrane,GB
+I2800722420,Ottawa Hospital,CA
+I145311948,Johns Hopkins University,US
+I921990950,University of Colorado Denver,US
+I1283280774,Brigham and Women's Hospital,US
+I136199984,Harvard University,US
+I4391767969,BMJ Group (United Kingdom),GB
+I4210119109,Indiana University Bloomington,US
+I592451,Indiana University,US
+I36234482,University of Bristol,GB
+I45129253,University College London,GB
+I1297363086,St. Michael's Hospital,CA
+I185261750,University of Toronto,CA
+I204722609,Queen's University,CA
+I4399598460,Unity Health Toronto,CA
+I4210145570,Bruyère,CA
+I1291425158,Google (United States),US
+I1174212,University of Southern California,US
+I4210114444,Meta (United States),US
+I57206974,New York University,US
+I70931966,Université de Montréal,CA
+I4210161460,OpenAI (United States),US
+I4210117453,Dana-Farber Cancer Institute,US
+I4210138560,European Molecular Biology Laboratory,DE
+I4210142260,Max Planck Institute for Molecular Genetics,DE
+I201448701,University of Washington,US
+I1283103587,AT&T (United States),US
+I126520041,University of Science and Technology of China,CN
+I4210113369,Microsoft Research Asia (China),CN
+I33256026,German Research Centre for Artificial Intelligence,DE
+I4210156221,Allen Institute for Artificial Intelligence,US
+I4654613,University of Warsaw,PL
+I4210127875,Nvidia (United States),US
+I40120149,University of Oxford,GB
+I113979032,Twitter (United States),US
+I4405267437,Qure.ai Technologies Private Limited (India),IN
+I205783295,Cornell University,US
+I99065089,Tsinghua University,CN
+I94722563,University of Jyväskylä,FI
+I4210098317,Quansight (United States),US
+I100005738,Brigham Young University,US
+I1330342723,Mayo Clinic,US
+I4210104575,Anaconda (United States),US
+I4210121859,Enthought (United States),US
+I149919469,California Polytechnic State University,US
+I161318765,"University of California, Los Angeles",US
+I1343871089,Los Alamos National Laboratory,US
+I118501908,National Research University Higher School of Economics,RU
+I111112146,Tallinn University of Technology,EE
+I79619799,University of Birmingham,GB
+I4210128657,WayRay (Russia),RU
+I1334950195,Australian Nuclear Science and Technology Organisation,AU
+I24603500,University of Massachusetts Amherst,US
+I193170854,Bruker (United States),US
+I92715842,University of West Bohemia in Pilsen,CZ
+I86519309,The University of Texas at Austin,US
+I4388482684,Utah State University Space Dynamics Laboratory,US
+I110200422,Universidade Federal de Minas Gerais,BR
+I4210148186,Google (Canada),CA
+I11947397,Tata Institute of Fundamental Research,IN
+I4210090503,International Centre for Theoretical Sciences,IN
+I74796645,"Birla Institute of Technology and Science, Pilani",IN
+I180437899,University of Bremen,DE
+I157725225,University of Illinois Urbana-Champaign,US
+I1294671590,Centre National de la Recherche Scientifique,FR
+I15057530,Université de Bordeaux,FR
+I4210091746,Institut d’Optique Graduate School,FR
+I4210139871,"Laboratoire Photonique, Numérique et Nanosciences",FR
+I2802905149,Federal Reserve Board of Governors,US
+I4210093199,Orexplore (Sweden),SE
+I84218800,"University of California, Davis",US
+I150468666,Emory University,US
+I4210094202,Applied BioMath (United States),US
+I2277624104,Fondazione Bruno Kessler,IT
+I241749,University of Cambridge,GB
+I21491767,Aix-Marseille Université,FR
+I4210128689,Laboratoire de Mécanique et d’Acoustique,FR
+I4210142724,Centrale Méditerranée,FR
+I223822909,Heidelberg University,DE
+I4210166982,ABB (Germany),DE
+I94509681,Technische Universität Braunschweig,DE
+I148283060,Lawrence Berkeley National Laboratory,US
+I179225836,University of Augsburg,DE
+I4388482719,"Applied Research Laboratories, The University of Texas at Austin",US
+I1285204247,Cincinnati Children's Hospital Medical Center,US
+I63135867,University of Cincinnati,US
+I4210148559,École nationale supérieure de techniques avancées Bretagne,FR
+I4210144898,Excellence Cluster Universe,DE
+I8204097,Ludwig-Maximilians-Universität München,DE
+I4210100286,Biohub,US
+I153976015,University of Ljubljana,SI
+I129604602,The University of Sydney,AU
+I162148367,Pontificia Universidad Católica de Chile,CL
+I4210091772,Max Planck Institute for Extraterrestrial Physics,DE
+I100066346,University of Stuttgart,DE
+I41455075,Universidade Federal de Campina Grande,BR
+I32021983,Christian-Albrechts-Universität zu Kiel,DE
+I106165777,University of Central Florida,US
+I188538660,University of Colorado Boulder,US
+I40347166,University of Chicago,US
+I8087733,University of Tübingen,DE
+I4210139661,Two Sigma Investments (United States),US
+I62916508,Technical University of Munich,DE
+I1343180700,Intel (United States),US
+I2799548008,D. E. Shaw Research,US
+I129774422,University of Vienna,AT
+I28407311,University of Manchester,GB
+I135310074,University of Wisconsin–Madison,US
+I189158943,University of Milan,IT
+I166644833,Kavli Institute for the Physics and Mathematics of the Universe,JP
+I59781447,Inter-University Centre for Astronomy and Astrophysics,IN
+I94234084,Indian Institute of Technology Kanpur,IN
+I1326498283,Institut national de recherche en sciences et technologies du numérique,FR
+I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR
+I2801360556,CEA Paris-Saclay - Etablissement de Saclay,FR
+I4210126360,Centre Inria de Saclay,FR
+I4210128565,CEA Paris-Saclay,FR
+I4210131947,Nuxe (France),FR
+I65837984,Kobe University,JP
+I78577930,Columbia University,US
+I157674565,University of Liège,BE
+I51441396,Bauhaus-Universität Weimar,DE
+I103084370,Total (France),FR
+I4210090411,Google DeepMind (United Kingdom),GB
+I139264467,Seoul National University,KR
+I87445476,Xi'an Jiaotong University,CN
+I97018004,Stanford University,US
+I27837315,University of Michigan,US
+I63966007,Massachusetts Institute of Technology,US
+I114027177,University of North Carolina at Chapel Hill,US
+I109736498,Canadian Institute for Advanced Research,CA
+I185163786,King Abdulaziz University,SA
+I84392919,Temple University,US
+I69740276,Tokyo Metropolitan University,JP
+I60587646,Brno University of Technology,CZ
+I139759216,Beijing University of Posts and Telecommunications,CN
+I2613432,University of South Florida,US
+I107639228,University of Notre Dame,US
+I192454743,Sandia National Laboratories California,US
+I4210104735,Sandia National Laboratories,US
+I1290206253,Microsoft (United States),US
+I4210105678,Microsoft (Finland),FI
+I26092322,Stellenbosch University,ZA
+I4210100430,Google (Switzerland),CH
+I1311688040,Amazon (United States),US
+I141945490,University of British Columbia,CA
+I165733156,University of Georgia,US
+I204250578,"University of California, Irvine",US
+I137902535,North Carolina State University,US
+I173911158,Iowa State University,US
+I161046081,University of Freiburg,DE
+I129043915,University of Udine,IT
+I4210163092,Istituto Nazionale per la Fisica della Materia,IT
+I138549579,Scuola Internazionale Superiore di Studi Avanzati,IT
+I4210145605,"Institut de minéralogie, de physique des matériaux et de cosmochimie",FR
+I4405264447,Université Pierre-et-Marie-Curie,FR
+I20089843,Princeton University,US
+I4210119786,Cineca,IT
+I130238516,University of Minnesota,US
+I142631665,École nationale des ponts et chaussées,FR
+I2800365227,Paris-Est Sup,FR
+I4210128309,CERMICS,FR
+I4405278519,Pôle de recherche et d'enseignement supérieur Université Paris-Est,FR
+I66752286,University of Milano-Bicocca,IT
+I12323705,The Abdus Salam International Centre for Theoretical Physics (ICTP),IT
+I206945453,Paderborn University,DE
+I3006985408,Jožef Stefan Institute,SI
+I35440088,ETH Zurich,CH
+I5124864,École Polytechnique Fédérale de Lausanne,CH
+I4400573273,Minnesota Supercomputing Institute,US
+I16733864,National Taiwan University,TW
+I193619901,Constructor University,DE
+I4387930290,Anthropic (United States),US
+I4210144839,Hamad bin Khalifa University,QA
+I2252078561,Meta (Israel),IL
+I27804330,Brown University,US
+I79576946,University of Pennsylvania,US
+I121797337,Leiden University,NL
+I913958620,Erasmus University Rotterdam,NL
+I149899117,Max Planck Society,DE
+I4210112925,Max Planck Institute for Biological Cybernetics,DE
+I181046868,BI Norwegian Business School,NO
+I200769079,Hong Kong University of Science and Technology,HK
+I4210143426,Institute for the Study of Learning and Expertise,US
+I4210108471,Le Mans Université,FR
+I45683168,Polytechnique Montréal,CA
+I56435720,Université Paris Dauphine-PSL,FR
+I154986956,European Centre for Medium-Range Weather Forecasts,GB
+I2801997990,Japan Meteorological Agency,JP
+I1293302089,Swedish Meteorological and Hydrological Institute,SE
+I41466953,European Organisation for the Exploitation of Meteorological Satellites,DE
+I130828816,University of Leeds,GB
+I1335415512,Korea Meteorological Administration,KR
+I203172682,Northern Arizona University,US
+I4210140884,National Cancer Institute,US
+I66958751,Woods Hole Oceanographic Institution,US
+I124055696,University of Copenhagen,DK
+I4391767703,Novo Nordisk Foundation Center for Basic Metabolic Research,DK
+I193223587,University of Trento,IT
+I19820366,Chinese Academy of Sciences,CN
+I4210112230,State Key Laboratory of Plant Genomics,CN
+I4210124606,Institute of Genetics and Developmental Biology,CN
+I4210165038,University of Chinese Academy of Sciences,CN
+I180670191,"University of California, San Francisco",US
+I1335321130,Children's Hospital of Philadelphia,US
+I142606810,Pacific Northwest National Laboratory,US
+I36258959,University of California San Diego,US
+I3148997608,Institute for Systems Biology,US
+I129902397,Dalhousie University,CA
+I4405260628,"University of British Columbia, Okanagan Campus",CA
+I2801284671,Shedd Aquarium,US
+I101527212,Statens Serum Institut,DK
+I51713134,University of Colorado Anschutz,US
+I87216513,Michigan State University,US
+I107606265,Broad Institute,US
+I118347636,Australian National University,AU
+I44260953,Heinrich Heine University Düsseldorf,DE
+I4394709116,UNSW Canberra,AU
+I31766871,Sookmyung Women's University,KR
+I26538001,San Diego State University,US
+I150209017,Scripps Institution of Oceanography,US
+I1344073410,Howard Hughes Medical Institute,US
+I4210112458,Max Planck Institute for Developmental Biology,DE
+I92446798,Colorado State University,US
+I4210138624,University of Washington Bothell,US
+I70983195,Syracuse University,US
+I97098773,Webster University,US
+I1312222531,Agricultural Research Service,US
+I1336096307,United States Department of Agriculture,US
+I79620101,University of Arkansas for Medical Sciences,US
+I167576493,Colorado School of Mines,US
+I1308126019,National Oceanic and Atmospheric Administration,US
+I2802094821,NOAA Atlantic Oceanographic and Meteorological Laboratories,US
+I2802162544,Northern Gulf Institute,US
+I44854399,University of Southern Mississippi,US
+I156087764,"University of California, Merced",US
+I913481162,Wageningen University & Research,NL
+I138006243,University of Arizona,US
+I31512782,Technische Universität Darmstadt,DE
+I123044942,Universitat Autònoma de Barcelona,ES
+I9617848,Universitat Politècnica de Catalunya,ES
+I108192572,HEC Montréal,CA
+I4210098366,"Institute of Information Science, Academia Sinica",TW
+I84653119,Academia Sinica,TW
+I140172145,University of Connecticut,US
+I21193070,Beijing Jiaotong University,CN
+I99464096,KU Leuven,BE
+I98677209,University of Edinburgh,GB
+I4210164937,Microsoft Research (United Kingdom),GB
+I15196421,University of Applied Sciences and Arts of Southern Switzerland,CH
+I2614128279,Dalle Molle Institute for Artificial Intelligence Research,CH
+I57201433,Università della Svizzera italiana,CH
+I11701301,Griffith University,AU
+I48379061,Shahid Beheshti University,IR
+I102322142,"Rutgers, The State University of New Jersey",US

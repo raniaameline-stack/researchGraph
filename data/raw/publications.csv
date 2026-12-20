@@ -1,0 +1,101 @@
+﻿id,title,publication_year,doi,cited_by_count
+W2911964244,Random Forests,2001,https://doi.org/10.1023/a:1010933404324,176088
+W3118615836,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,2021,https://doi.org/10.1136/bmj.n71,169555
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,https://doi.org/10.18653/v1/n19-1423,158513
+W2964121744,Adam: A Method for Stochastic Optimization,2015,,139887
+W2626778328,Attention Is All You Need,2017,https://doi.org/10.48550/arxiv.1706.03762,133054
+W2919115771,Deep learning,2015,https://doi.org/10.1038/nature14539,114441
+W1522301498,Adam: A Method for Stochastic Optimization,2014,https://doi.org/10.48550/arxiv.1412.6980,103215
+W2582743722,R: A Language and Environment for Statistical Computing,2000,https://doi.org/10.32614/r.manuals,102855
+W2179438025,Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2,2014,https://doi.org/10.1186/s13059-014-0550-8,98905
+W2163605009,ImageNet classification with deep convolutional neural networks,2017,https://doi.org/10.1145/3065386,94696
+W2295598076,XGBoost: A Scalable Tree Boosting System,2016,https://doi.org/10.1145/2939672.2939785,80780
+W2112796928,Gradient-based learning applied to document recognition,1998,https://doi.org/10.1109/5.726791,76136
+W639708223,Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks,2016,https://doi.org/10.1109/tpami.2016.2577031,75991
+W4239510810,Support-Vector Networks,1995,https://doi.org/10.1007/bf00994018,75939
+W2997591727,Scikit-learn: Machine Learning in Python,2011,,74196
+W3094502228,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,2020,https://doi.org/10.48550/arxiv.2010.11929,73745
+W1483870316,"You Only Look Once: Unified, Real-Time Object Detection",2016,https://doi.org/10.1109/cvpr.2016.91,70181
+W2970971581,"PyTorch: An Imperative Style, High-Performance Deep Learning Library",2019,https://doi.org/10.48550/arxiv.1912.01703,69363
+W3135367836,Learning Transferable Visual Models From Natural Language Supervision,2021,https://doi.org/10.48550/arxiv.2103.00020,67840
+W3030163527,Language Models are Few-Shot Learners,2020,https://doi.org/10.48550/arxiv.2005.14165,64291
+W2963446712,Densely Connected Convolutional Networks,2017,https://doi.org/10.1109/cvpr.2017.243,60262
+W4327810158,GPT-4 Technical Report,2023,https://doi.org/10.48550/arxiv.2303.08774,58267
+W3003257820,SciPy 1.0: fundamental algorithms for scientific computing in Python,2020,https://doi.org/10.1038/s41592-019-0686-2,57317
+W2126105956,A fast and elitist multiobjective genetic algorithm: NSGA-II,2002,https://doi.org/10.1109/4235.996017,57096
+W4212863985,Pattern Recognition and Machine Learning,2006,https://doi.org/10.1007/978-0-387-45528-0,53628
+W2101234009,Scikit-learn: Machine Learning in Python,2012,https://doi.org/10.48550/arxiv.1201.0490,53367
+W2095705004,Dropout: a simple way to prevent neural networks from overfitting,2014,,52959
+W3177828909,Highly accurate protein structure prediction with AlphaFold,2021,https://doi.org/10.1038/s41586-021-03819-2,51778
+W3138516171,Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,2021,https://doi.org/10.1109/iccv48922.2021.00986,51774
+W2117539524,ImageNet Large Scale Visual Recognition Challenge,2015,https://doi.org/10.1007/s11263-015-0816-y,49745
+W1959608418,Auto-Encoding Variational Bayes,2013,https://doi.org/10.48550/arxiv.1312.6114,49075
+W2519887557,Semi-Supervised Classification with Graph Convolutional Networks,2016,https://doi.org/10.48550/arxiv.1609.02907,46991
+W2311203695,MEGA7: Molecular Evolutionary Genetics Analysis Version 7.0 for Bigger Datasets,2016,https://doi.org/10.1093/molbev/msw054,46142
+W1614298861,Efficient Estimation of Word Representations in Vector Space,2013,https://doi.org/10.48550/arxiv.1301.3781,45537
+W1836465849,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,2015,https://doi.org/10.48550/arxiv.1502.03167,44598
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,2019,https://doi.org/10.48550/arxiv.1907.11692,43926
+W2736601468,Proximal Policy Optimization Algorithms,2017,https://doi.org/10.48550/arxiv.1707.06347,43601
+W2148143831,SMOTE: Synthetic Minority Over-sampling Technique,2002,https://doi.org/10.1613/jair.953,42616
+W3168867926,LoRA: Low-Rank Adaptation of Large Language Models,2022,https://doi.org/10.48550/arxiv.2106.09685,42286
+W1678356000,Greedy function approximation: A gradient boosting machine.,2001,https://doi.org/10.1214/aos/1013203451,41533
+W7133224126,Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models,2022,https://doi.org/10.52202/068431-1800,41437
+W3011460294,"Genetic Algorithms in Search, Optimization & Machine Learning",1989,,40983
+W4312933868,High-Resolution Image Synthesis with Latent Diffusion Models,2022,https://doi.org/10.1109/cvpr52688.2022.01042,39818
+W2153579005,Distributed Representations of Words and Phrases and their Compositionality,2013,https://doi.org/10.48550/arxiv.1310.4546,38723
+W2963163009,MobileNetV2: Inverted Residuals and Linear Bottlenecks,2018,https://doi.org/10.1109/cvpr.2018.00474,38720
+W2102605133,Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation,2014,https://doi.org/10.1109/cvpr.2014.81,38687
+W2796347433,YOLOv3: An Incremental Improvement,2018,https://doi.org/10.48550/arxiv.1804.02767,37653
+W3035965352,Array programming with NumPy,2020,https://doi.org/10.1038/s41586-020-2649-2,37157
+W2612445135,MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications,2017,https://doi.org/10.48550/arxiv.1704.04861,36107
+W1975994995,Distribution of the Estimators for Autoregressive Time Series With a Unit Root,1979,https://doi.org/10.1080/01621459.1979.10482531,36011
+W2908510526,Decoupled Weight Decay Regularization,2017,https://doi.org/10.48550/arxiv.1711.05101,35780
+W2098126593,Inference of Population Structure Using Multilocus Genotype Data,2000,https://doi.org/10.1093/genetics/155.2.945,35291
+W2156909104,The Nature of Statistical Learning Theory,1995,https://doi.org/10.1007/978-1-4757-2440-0,35129
+W2946948417,EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks,2019,https://doi.org/10.48550/arxiv.1905.11946,35029
+W2120145199,QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials,2009,https://doi.org/10.1088/0953-8984/21/39/395502,34945
+W2153635508,LIBSVM: A library for support vector machines,2011,https://doi.org/10.1145/1961189.1961199,34897
+W2133564696,Neural Machine Translation by Jointly Learning to Align and Translate,2014,https://doi.org/10.48550/arxiv.1409.0473,34063
+W2912934387,Bagging Predictors,1996,https://doi.org/10.1007/bf00058655,34056
+W2981852735,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,2019,https://doi.org/10.48550/arxiv.1910.10683,33294
+W2787894218,The Elements of Statistical Learning,2009,https://doi.org/10.1007/978-0-387-84858-7,33277
+W4401306886,The Llama 3 Herd of Models,2024,https://doi.org/10.48550/arxiv.2407.21783,32799
+W1821462560,Distilling the Knowledge in a Neural Network,2015,https://doi.org/10.48550/arxiv.1503.02531,32291
+W7133211372,Training Language Models to Follow Instructions with Human Feedback,2022,https://doi.org/10.52202/068431-2011,32067
+W2560438049,Rayyan—a web and mobile app for systematic reviews,2016,https://doi.org/10.1186/s13643-016-0384-4,31894
+W3098425262,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020,https://doi.org/10.48550/arxiv.2005.11401,31554
+W3146083582,Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective,1988,https://doi.org/10.2307/3178066,31145
+W4322718191,LLaMA: Open and Efficient Foundation Language Models,2023,https://doi.org/10.48550/arxiv.2302.13971,30546
+W2282821441,"""Why Should I Trust You?"": Explaining the Predictions of Any Classifier",2016,https://doi.org/10.1145/2939672.2939778,30139
+W2899283552,Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations,2018,https://doi.org/10.1016/j.jcp.2018.10.045,30123
+W2541884796,Communication-Efficient Learning of Deep Networks from Decentralized Data,2016,https://doi.org/10.48550/arxiv.1602.05629,29768
+W2150220236,"Software survey: VOSviewer, a computer program for bibliometric mapping",2009,https://doi.org/10.1007/s11192-009-0146-3,29681
+W1746819321,Gaussian Processes for Machine Learning,2005,https://doi.org/10.7551/mitpress/3206.001.0001,29497
+W2962793481,Unpaired Image-to-Image Translation Using Cycle-Consistent Adversarial Networks,2017,https://doi.org/10.1109/iccv.2017.244,29355
+W2964523010,Literature review as a research methodology: An overview and guidelines,2019,https://doi.org/10.1016/j.jbusres.2019.07.039,29353
+W2165698076,A Survey on Transfer Learning,2009,https://doi.org/10.1109/tkde.2009.191,28576
+W2158698691,An introduction to ROC analysis,2005,https://doi.org/10.1016/j.patrec.2005.10.010,28500
+W2157331557,Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation,2014,https://doi.org/10.3115/v1/d14-1179,28401
+W1966327575,WGCNA: an R package for weighted correlation network analysis,2008,https://doi.org/10.1186/1471-2105-9-559,27299
+W3030520226,End-to-End Object Detection with Transformers,2020,https://doi.org/10.1007/978-3-030-58452-8_13,27171
+W2149706766,Induction of Decision Trees,1986,https://doi.org/10.1007/bf00116251,26847
+W2121745948,The ERA‐Interim reanalysis: configuration and performance of the data assimilation system,2011,https://doi.org/10.1002/qj.828,26736
+W1945616565,Explaining and Harnessing Adversarial Examples,2014,https://doi.org/10.48550/arxiv.1412.6572,26076
+W2963276645,"Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2",2019,https://doi.org/10.1038/s41587-019-0209-9,25856
+W2412782625,"DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",2017,https://doi.org/10.1109/tpami.2017.2699184,25762
+W2970641574,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,2019,https://doi.org/10.18653/v1/d19-1410,25761
+W2766453196,Graph Attention Networks,2017,https://doi.org/10.17863/cam.48429,25340
+W2624431344,Inductive Representation Learning on Large Graphs,2017,https://doi.org/10.48550/arxiv.1706.02216,25280
+W4384918448,Llama 2: Open Foundation and Fine-Tuned Chat Models,2023,https://doi.org/10.48550/arxiv.2307.09288,25157
+W3018757597,YOLOv4: Optimal Speed and Accuracy of Object Detection,2020,https://doi.org/10.48550/arxiv.2004.10934,25102
+W2964309882,Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation,2018,https://doi.org/10.1007/978-3-030-01234-2_49,25069
+W2768348081,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,2017,,25035
+W1677182931,Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification,2015,https://doi.org/10.1109/iccv.2015.123,24957
+W2122825543,Regularization and Variable Selection Via the Elastic Net,2005,https://doi.org/10.1111/j.1467-9868.2005.00503.x,24816
+W4251751280,MEGA11: Molecular Evolutionary Genetics Analysis Version 11,2021,https://doi.org/10.1093/molbev/msab120,24522
+W2031489346,The Pascal Visual Object Classes (VOC) Challenge,2009,https://doi.org/10.1007/s11263-009-0275-4,23840
+W2076063813,Deep learning in neural networks: An overview,2014,https://doi.org/10.1016/j.neunet.2014.09.003,23259
+W2402144811,TensorFlow: A system for large-scale machine learning,2016,https://doi.org/10.48550/arxiv.1605.08695,23080
+W2061438946,Grey Wolf Optimizer,2014,https://doi.org/10.1016/j.advengsoft.2013.12.007,22747
+W4292363360,Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers,2011,https://doi.org/10.1561/2200000016,22709
+W2557283755,Deep Learning,2016,,22238

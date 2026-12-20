@@ -1,0 +1,994 @@
+﻿id,name,id_source
+openalex:A5039125390,Leo Breiman,OpenAlex
+openalex:A5089979303,Matthew James Page,OpenAlex
+openalex:A5015844348,Joanne E. McKenzie,OpenAlex
+openalex:A5061726857,Patrick M.M. Bossuyt,OpenAlex
+openalex:A5065028933,Isabelle Boutron,OpenAlex
+openalex:A5090700680,Tammy C Hoffmann,OpenAlex
+openalex:A5031204654,Cynthia D. Mulrow,OpenAlex
+openalex:A5091561305,Larissa Shamseer,OpenAlex
+openalex:A5076572041,Jennifer Marie Tetzlaff,OpenAlex
+openalex:A5041615321,Elie A. Akl,OpenAlex
+openalex:A5012486829,Sue Brennan,OpenAlex
+openalex:A5070442023,Roger Chou,OpenAlex
+openalex:A5003504334,Julie Glanville,OpenAlex
+openalex:A5054403907,Jeremy Grimshaw,OpenAlex
+openalex:A5110728949,Asbjørn Hróbjartsson,OpenAlex
+openalex:A5007813511,Manoj Mathew Lalu,OpenAlex
+openalex:A5072760500,Tianjing Li,OpenAlex
+openalex:A5054045289,Elizabeth Loder,OpenAlex
+openalex:A5055917772,Evan Mayo‐Wilson,OpenAlex
+openalex:A5074391235,Steve J McDonald,OpenAlex
+openalex:A5037094305,Luke Aidan McGuinness,OpenAlex
+openalex:A5082927689,Lesley A. Stewart,OpenAlex
+openalex:A5090183643,James Thomas,OpenAlex
+openalex:A5074901391,Andrea C. Tricco,OpenAlex
+openalex:A5029006782,Vivian Andrea Welch,OpenAlex
+openalex:A5077388783,Penny F. Whiting,OpenAlex
+openalex:A5068353058,David Moher,OpenAlex
+openalex:A5057457287,Jacob Devlin,OpenAlex
+openalex:A5127838054,Ming-Wei Chang,OpenAlex
+openalex:A5081862885,Kenton Lee,OpenAlex
+openalex:A5053947885,Kristina Toutanova,OpenAlex
+openalex:A5159789263,D.P. Kingma,OpenAlex
+openalex:A5159925783,L.J. Ba,OpenAlex
+openalex:A5103024730,Ashish Vaswani,OpenAlex
+openalex:A5021878400,Noam Shazeer,OpenAlex
+openalex:A5005777963,Niki Jitendra Parmar,OpenAlex
+openalex:A5022416424,Jakob Uszkoreit,OpenAlex
+openalex:A5023448834,Llion Jones,OpenAlex
+openalex:A5079288315,Aidan N. Gomez,OpenAlex
+openalex:A5031789995,Łukasz Kaiser,OpenAlex
+openalex:A5045719436,Illia Polosukhin,OpenAlex
+openalex:A5001226970,Yann LeCun,OpenAlex
+openalex:A5086198262,Yoshua Bengio,OpenAlex
+openalex:A5108093963,Geoffrey E. Hinton,OpenAlex
+openalex:A5024065815,Diederik P. Kingma,OpenAlex
+openalex:A5012276327,Jimmy Lei Ba,OpenAlex
+openalex:A5114176909,R Core Team,OpenAlex
+openalex:A5049770701,Michael I. Love,OpenAlex
+openalex:A5029601108,Wolfgang K. Huber,OpenAlex
+openalex:A5022280742,Simon Anders,OpenAlex
+openalex:A5031152245,Alex Krizhevsky,OpenAlex
+openalex:A5006446297,Ilya Sutskever,OpenAlex
+fallback:tianqi-chen,Tianqi Chen,Fallback
+openalex:A5090739892,Carlos Guestrin,OpenAlex
+openalex:A5019206666,Léon Bottou,OpenAlex
+openalex:A5026605560,Patrick Haffner,OpenAlex
+openalex:A5100824251,Shaoqing Ren,OpenAlex
+openalex:A5100700361,Kaiming He,OpenAlex
+openalex:A5049246408,Ross B. Girshick,OpenAlex
+openalex:A5101425421,Jian Sun,OpenAlex
+openalex:A5013243115,Corinna Cortes,OpenAlex
+openalex:A5062753972,Vladimir N. Vapnik,OpenAlex
+openalex:A5001344255,PedregosaFabian,OpenAlex
+openalex:A5015155577,VaroquauxGaël,OpenAlex
+openalex:A5082193384,GramfortAlexandre,OpenAlex
+openalex:A5046730698,MichelVincent,OpenAlex
+openalex:A5057304980,ThirionBertrand,OpenAlex
+openalex:A5031085857,GriselOlivier,OpenAlex
+openalex:A5023292999,BlondelMathieu,OpenAlex
+openalex:A5088096317,PrettenhoferPeter,OpenAlex
+openalex:A5083564992,WeissRon,OpenAlex
+openalex:A5056576127,DubourgVincent,OpenAlex
+openalex:A5082383435,VanderplasJake,OpenAlex
+openalex:A5027220078,PassosAlexandre,OpenAlex
+openalex:A5002306909,CournapeauDavid,OpenAlex
+openalex:A5026983194,BrucherMatthieu,OpenAlex
+openalex:A5014917008,PerrotMatthieu,OpenAlex
+openalex:A5034896968,DuchesnayÉdouard,OpenAlex
+openalex:A5090113830,Alexey Dosovitskiy,OpenAlex
+openalex:A5055629014,Lucas Beyer,OpenAlex
+openalex:A5000026575,Alexander Kolesnikov,OpenAlex
+openalex:A5038019602,Dirk Weissenborn,OpenAlex
+openalex:A5071668416,Xiaohua Zhai,OpenAlex
+openalex:A5083016682,Thomas Unterthiner,OpenAlex
+openalex:A5102906366,Mostafa Dehghani,OpenAlex
+openalex:A5088239541,Matthias Minderer,OpenAlex
+openalex:A5071956319,Georg Heigold,OpenAlex
+openalex:A5041958651,Sylvain Gelly,OpenAlex
+openalex:A5068878643,Neil Houlsby,OpenAlex
+openalex:A5062301070,Joseph Redmon,OpenAlex
+openalex:A5046849436,Santosh Divvala,OpenAlex
+openalex:A5101576595,Ali Farhadi,OpenAlex
+openalex:A5004759214,Adam Paszke,OpenAlex
+openalex:A5084196073,Sam Gross,OpenAlex
+openalex:A5032569443,Francisco Massa,OpenAlex
+openalex:A5029862712,Adam K. Lerer,OpenAlex
+openalex:A5064976870,James Bradbury,OpenAlex
+openalex:A5032983950,Gregory Chanan,OpenAlex
+openalex:A5079869401,Trevor Killeen,OpenAlex
+openalex:A5101484037,Zeming Lin,OpenAlex
+openalex:A5078016863,Natalia E. Gimelshein,OpenAlex
+openalex:A5102937362,Luca Antiga,OpenAlex
+openalex:A5027893749,Alban Desmaison,OpenAlex
+fallback:kopf-andreas,"Köpf, Andreas",Fallback
+openalex:A5101173534,Edward Z. Yang,OpenAlex
+openalex:A5008830900,Zachary DeVito,OpenAlex
+openalex:A5029482260,Martin Raison,OpenAlex
+openalex:A5061046370,Alykhan Tejani,OpenAlex
+openalex:A5036644592,Sasank Chilamkurthy,OpenAlex
+openalex:A5028992619,Benoit Steiner,OpenAlex
+openalex:A5101664962,Lu Fang,OpenAlex
+openalex:A5101874862,Junjie Bai,OpenAlex
+openalex:A5002078510,Soumith Chintala,OpenAlex
+openalex:A5051250767,Alec Radford,OpenAlex
+openalex:A5100726106,Jong Wook Kim,OpenAlex
+openalex:A5007406730,Chris Hallacy,OpenAlex
+fallback:ramesh-aditya,"Ramesh, Aditya",Fallback
+openalex:A5108118480,Gabriel Goh,OpenAlex
+openalex:A5057289323,Sandhini Agarwal,OpenAlex
+openalex:A5059260582,Girish Sastry,OpenAlex
+openalex:A5030305998,Amanda Askell,OpenAlex
+openalex:A5028772381,Pamela Mishkin,OpenAlex
+openalex:A5031107879,Jack Clark,OpenAlex
+openalex:A5064685592,Gretchen Marie Krueger,OpenAlex
+fallback:brown-tom-b,"Brown, Tom B.",Fallback
+openalex:A5084254760,Benjamin Mann,OpenAlex
+openalex:A5080941449,Nick Ryder,OpenAlex
+openalex:A5031060893,Melanie Subbiah,OpenAlex
+openalex:A5053213601,Jared Kaplan,OpenAlex
+openalex:A5076418776,Prafulla Dhariwal,OpenAlex
+openalex:A5043840749,Arvind Neelakantan,OpenAlex
+openalex:A5083109184,Pranav Shyam,OpenAlex
+openalex:A5070026510,Ariel Herbert-Voss,OpenAlex
+openalex:A5110225167,Tom Henighan,OpenAlex
+openalex:A5084512458,Rewon Child,OpenAlex
+fallback:ziegler-daniel-m,"Ziegler, Daniel M.",Fallback
+openalex:A5081413425,Jeffrey Wu,OpenAlex
+openalex:A5089232745,Clemens Winter,OpenAlex
+openalex:A5002922045,Christopher Hesse,OpenAlex
+openalex:A5030935953,Mark I-Cheng Chen,OpenAlex
+fallback:sigler-eric,"Sigler, Eric",Fallback
+openalex:A5048200646,Mateusz Litwin,OpenAlex
+openalex:A5026541761,Scott Gray,OpenAlex
+openalex:A5057742306,Benjamin Chess,OpenAlex
+openalex:A5022674572,Christopher Berner,OpenAlex
+openalex:A5054887773,Sam McCandlish,OpenAlex
+openalex:A5066197394,Dario Amodei,OpenAlex
+openalex:A5013240918,Gao Ming Huang,OpenAlex
+openalex:A5100452089,Zhuang Liu,OpenAlex
+openalex:A5109065097,Laurens J. P. van der Maaten,OpenAlex
+openalex:A5006380227,Kilian Q. Weinberger,OpenAlex
+openalex:A5165994337,OpenAI,OpenAlex
+openalex:A5032275803,Joshua Achiam,OpenAlex
+openalex:A5110211174,Steven Adler,OpenAlex
+openalex:A5061889846,Lama Ahmad,OpenAlex
+openalex:A5046491870,Ilge Akkaya,OpenAlex
+openalex:A5165994461,Florencia Leoni Aleman,OpenAlex
+openalex:A5165994467,Diogo Almeida,OpenAlex
+openalex:A5165994474,Janko Altenschmidt,OpenAlex
+openalex:A5165994482,Sam Altman,OpenAlex
+openalex:A5099111309,Shyamal Anadkat,OpenAlex
+openalex:A5165994344,Red Avila,OpenAlex
+openalex:A5085244021,Igor Babuschkin,OpenAlex
+openalex:A5082224513,Suchir Balaji,OpenAlex
+openalex:A5165994362,Valerie Balcom,OpenAlex
+openalex:A5091447107,Paul Baltescu,OpenAlex
+openalex:A5165994373,Haiming Bao,OpenAlex
+openalex:A5043772703,Mohammad Bavarian,OpenAlex
+openalex:A5165994382,Jeff Belgum,OpenAlex
+openalex:A5165994389,Irwan Bello,OpenAlex
+openalex:A5165994393,Jake Berdine,OpenAlex
+openalex:A5165994399,Gabriel Bernadett-Shapiro,OpenAlex
+openalex:A5165994403,Christopher Berner,OpenAlex
+openalex:A5165994407,Lenny Bogdonoff,OpenAlex
+openalex:A5114628417,Oleg Boiko,OpenAlex
+openalex:A5165994414,Madelaine Boyd,OpenAlex
+openalex:A5114619801,Anna-Luisa Brakman,OpenAlex
+openalex:A5040311065,Greg Brockman,OpenAlex
+openalex:A5165994437,Tim Brooks,OpenAlex
+openalex:A5066559387,Miles Brundage,OpenAlex
+openalex:A5165994438,Kevin Button,OpenAlex
+openalex:A5165994439,Trevor Cai,OpenAlex
+openalex:A5165994440,Rosie Campbell,OpenAlex
+openalex:A5110689589,Andrew B. Cann,OpenAlex
+openalex:A5165994441,Brittany Carey,OpenAlex
+openalex:A5165994442,Chelsea Carlson,OpenAlex
+openalex:A5165994443,Rory Carmichael,OpenAlex
+openalex:A5165994444,Brooke Chan,OpenAlex
+openalex:A5165994445,Che Chang,OpenAlex
+openalex:A5027861823,Fotis Chantzis,OpenAlex
+openalex:A5165994446,Derek Chen,OpenAlex
+openalex:A5165994447,Sully Chen,OpenAlex
+openalex:A5165994448,Ruby Chen,OpenAlex
+openalex:A5165994449,Jason Chen,OpenAlex
+openalex:A5165994450,Mark Chen,OpenAlex
+openalex:A5165994451,Ben Chess,OpenAlex
+openalex:A5165994452,Chester Cho,OpenAlex
+openalex:A5112527526,Casey Chu,OpenAlex
+openalex:A5051828575,Hyung Won Chung,OpenAlex
+openalex:A5165994453,Dave Cummings,OpenAlex
+openalex:A5165994454,Jeremiah Currier,OpenAlex
+openalex:A5165994455,Yunxing Dai,OpenAlex
+openalex:A5122307559,Cory Decareaux,OpenAlex
+openalex:A5165994456,Thomas Degry,OpenAlex
+openalex:A5165994457,Noah Deutsch,OpenAlex
+openalex:A5086729485,Damien Deville,OpenAlex
+openalex:A5165994458,Arka Dhar,OpenAlex
+openalex:A5069446643,David Dohan,OpenAlex
+openalex:A5165994459,Steve Dowling,OpenAlex
+openalex:A5165994460,Sheila Dunning,OpenAlex
+openalex:A5033112877,Adrien Ecoffet,OpenAlex
+openalex:A5165994462,Atty Eleti,OpenAlex
+openalex:A5065917408,Tyna Eloundou,OpenAlex
+openalex:A5165994463,David Farhi,OpenAlex
+openalex:A5029678131,Liam Fedus,OpenAlex
+openalex:A5114628411,Niko Felix,OpenAlex
+openalex:A5122328864,Simón Posada Fishman,OpenAlex
+openalex:A5165994464,Juston Forte,OpenAlex
+openalex:A5165994465,Isabella Fulford,OpenAlex
+openalex:A5165994466,Leo Gao,OpenAlex
+openalex:A5165994468,Elie Georges,OpenAlex
+openalex:A5165994469,Christian Gibson,OpenAlex
+openalex:A5165994470,Vik Goel,OpenAlex
+openalex:A5044989236,Tarun Gogineni,OpenAlex
+openalex:A5165994471,Rapha Gontijo-Lopes,OpenAlex
+openalex:A5042604848,Jonathan Gordon,OpenAlex
+openalex:A5165994472,Morgan Grafstein,OpenAlex
+openalex:A5165994473,Ryan Greene,OpenAlex
+openalex:A5165994475,Joshua Gross,OpenAlex
+openalex:A5061613634,Shixiang Shane Gu,OpenAlex
+openalex:A5165994476,Yufei Guo,OpenAlex
+openalex:A5165994477,Jesse Han,OpenAlex
+openalex:A5165994478,Jeff Harris,OpenAlex
+openalex:A5165994479,Yuchen He,OpenAlex
+openalex:A5165994480,Mike Heaton,OpenAlex
+openalex:A5095848427,Johannes Heidecke,OpenAlex
+openalex:A5165994481,Chris Hesse,OpenAlex
+openalex:A5165994483,Alan Hickey,OpenAlex
+openalex:A5165994484,Wade Hickey,OpenAlex
+openalex:A5165994485,Peter Hoeschele,OpenAlex
+openalex:A5091596210,Brandon Houghton,OpenAlex
+openalex:A5165994486,Kenny Hsu,OpenAlex
+openalex:A5165994487,Shengli Hu,OpenAlex
+openalex:A5165994488,Xin Hu,OpenAlex
+openalex:A5018598100,Joost Huizinga,OpenAlex
+openalex:A5165994489,Shantanu Jain,OpenAlex
+openalex:A5165994490,Shawn Jain,OpenAlex
+openalex:A5064221962,Pauli Virtanen,OpenAlex
+openalex:A5047155247,Ralf Gommers,OpenAlex
+openalex:A5019360202,Travis E. Oliphant,OpenAlex
+openalex:A5047018985,Matt Haberland,OpenAlex
+openalex:A5061717074,Tyler J. Reddy,OpenAlex
+openalex:A5023051838,David Cournapeau,OpenAlex
+openalex:A5030454460,Evgeni Burovski,OpenAlex
+openalex:A5051733624,Pearu Peterson,OpenAlex
+openalex:A5050562889,Warren Weckesser,OpenAlex
+openalex:A5012506346,Jonathan D. Bright,OpenAlex
+openalex:A5113352864,Stefan Johann Van Walt,OpenAlex
+openalex:A5047540997,Matthew Brett,OpenAlex
+openalex:A5065781964,Joshua Wilson,OpenAlex
+openalex:A5006349225,Jarrod Millman,OpenAlex
+openalex:A5075392500,Nikolay Mayorov,OpenAlex
+openalex:A5091153242,Andrew R. J. Nelson,OpenAlex
+openalex:A5160736979,Eric Jones,OpenAlex
+openalex:A5085464473,Robert Kern,OpenAlex
+openalex:A5160896364,Eric Larson,OpenAlex
+openalex:A5061906525,CJ Carey,OpenAlex
+openalex:A5080794898,İlhan Polat,OpenAlex
+openalex:A5071856444,Yu Feng,OpenAlex
+openalex:A5027662136,Eric W. Moore,OpenAlex
+openalex:A5038304150,Jake Vanderplas,OpenAlex
+openalex:A5042747703,Denis Laxalde,OpenAlex
+openalex:A5041158660,Josef Perktold,OpenAlex
+openalex:A5062280718,Robert Cimrman,OpenAlex
+openalex:A5056877945,Ian Henriksen,OpenAlex
+openalex:A5035978609,E. A. Quintero,OpenAlex
+openalex:A5152234494,Charles R. Harris,OpenAlex
+openalex:A5030889135,Anne M. Archibald,OpenAlex
+fallback:antonio-h-ribeiro,Antônio H. Ribeiro,Fallback
+openalex:A5105141183,Fabián Pedregosa,OpenAlex
+openalex:A5020300027,Paul van Mulbregt,OpenAlex
+fallback:scipy-1-0-contributors,SciPy 1.0 Contributors,Fallback
+openalex:A5060250810,Aditya Vijaykumar,OpenAlex
+openalex:A5064111710,Alessandro Pietro Bardelli,OpenAlex
+openalex:A5047284138,Alex Rothberg,OpenAlex
+openalex:A5082251695,Andreas Hilboll,OpenAlex
+fallback:andreas-kloeckner,Andreas Kloeckner,Fallback
+openalex:A5043772949,Anthony Scopatz,OpenAlex
+openalex:A5082768249,Antony Lee,OpenAlex
+openalex:A5057244887,Ariel Rokem,OpenAlex
+fallback:c-nathan-woods,C. Nathan Woods,Fallback
+openalex:A5017472276,Chad Fulton,OpenAlex
+openalex:A5014737071,Charles Masson,OpenAlex
+fallback:christian-haggstrom,Christian Häggström,Fallback
+openalex:A5152251107,Clark Fitzgerald,OpenAlex
+openalex:A5000879886,David Aaron Nicholson,OpenAlex
+openalex:A5085336567,David Hagen,OpenAlex
+openalex:A5015696190,Dmitrii V. Ṗasechnik,OpenAlex
+openalex:A5080101869,Emanuele Olivetti,OpenAlex
+openalex:A5160951256,Eric Martin,OpenAlex
+openalex:A5038378109,Eric Wieser,OpenAlex
+openalex:A5107337616,Fabrice Silva,OpenAlex
+openalex:A5045926623,Felix Lenders,OpenAlex
+fallback:florian-wilhelm,Florian Wilhelm,Fallback
+openalex:A5062598971,G. Young,OpenAlex
+openalex:A5080725117,Gavin A Price,OpenAlex
+openalex:A5012293647,Gert‐Ludwig Ingold,OpenAlex
+openalex:A5036467725,Gregory E. Allen,OpenAlex
+openalex:A5023016526,Gregory R. Lee,OpenAlex
+openalex:A5073757397,Hervé Audren,OpenAlex
+fallback:irvin-probst,Irvin Probst,Fallback
+openalex:A5107656958,Jörg P. Dietrich,OpenAlex
+openalex:A5000413092,Jacob Silterra,OpenAlex
+openalex:A5077772424,James T. Webber,OpenAlex
+openalex:A5046370866,Janko Slavič,OpenAlex
+openalex:A5079518059,Joel Nothman,OpenAlex
+openalex:A5071161265,Johannes Büchner,OpenAlex
+fallback:johannes-kulick,Johannes Kulick,Fallback
+openalex:A5071944294,Johannes L. Schönberger,OpenAlex
+openalex:A5035887854,José Vinícius de Miranda Cardoso,OpenAlex
+openalex:A5041981647,Joscha Reimer,OpenAlex
+openalex:A5087872218,Joseph Harrington,OpenAlex
+openalex:A5103239502,Juan Luis Cano,OpenAlex
+openalex:A5034447662,Juan Nunez-Iglesias,OpenAlex
+openalex:A5058269883,Justin Kuczynski,OpenAlex
+openalex:A5083325189,Kevin Tritz,OpenAlex
+openalex:A5003989273,Martin Thoma,OpenAlex
+openalex:A5031793291,Matthew G. Newville,OpenAlex
+openalex:A5068221391,Matthias Kümmerer,OpenAlex
+openalex:A5075592571,Maximilian C. Bolingbroke,OpenAlex
+fallback:michael-tartre,Michael Tartre,Fallback
+openalex:A5160952861,Mikhail Pak,OpenAlex
+fallback:nathaniel-j-smith,Nathaniel J. Smith,Fallback
+fallback:nikolai-nowaczyk,Nikolai Nowaczyk,Fallback
+openalex:A5104508990,Nikolay Shebanov,OpenAlex
+openalex:A5064277370,Oleksandr Pavlyk,OpenAlex
+openalex:A5040453994,Per A. Brodtkorb,OpenAlex
+fallback:perry-lee,Perry Lee,Fallback
+openalex:A5015946177,Robert T. McGibbon,OpenAlex
+openalex:A5028271020,Roman Feldbauer,OpenAlex
+openalex:A5107278968,Sam Lewis,OpenAlex
+openalex:A5016449779,Sam Tygier,OpenAlex
+openalex:A5057482475,Scott Sievert,OpenAlex
+openalex:A5027824085,Sebastiano Vigna,OpenAlex
+openalex:A5152198704,Stefan Peterson,OpenAlex
+fallback:surhud-more,Surhud More,Fallback
+fallback:tadeusz-pudlik,Tadeusz Pudlik,Fallback
+openalex:A5088394271,Kalyanmoy Deb,OpenAlex
+openalex:A5003443596,Amrit Pratap,OpenAlex
+fallback:s-agarwal,S. Agarwal,Fallback
+openalex:A5066045362,T. Meyarivan,OpenAlex
+fallback:chris-bishop,Chris Bishop,Fallback
+openalex:A5074733625,Gael P. Varoquaux,OpenAlex
+openalex:A5018256474,Alexandre Gramfort,OpenAlex
+fallback:michel-vincent,"Michel, Vincent",Fallback
+openalex:A5026762833,Bertrand Thirion,OpenAlex
+openalex:A5112700874,Olivier Grisel,OpenAlex
+openalex:A5049123454,Mathieu Blondel,OpenAlex
+fallback:muller-andreas,"Müller, Andreas",Fallback
+fallback:nothman-joel,"Nothman, Joel",Fallback
+openalex:A5017670779,Gilles Louppe,OpenAlex
+openalex:A5088660184,Peter Prettenhofer,OpenAlex
+openalex:A5103273436,Ron J. Weiss,OpenAlex
+fallback:dubourg-vincent,"Dubourg, Vincent",Fallback
+openalex:A5034029772,Alexandre Passos,OpenAlex
+openalex:A5050910015,Matthieu Brucher,OpenAlex
+openalex:A5107933380,Matthieu Perrot,OpenAlex
+openalex:A5007095962,Édouard Duchesnay,OpenAlex
+openalex:A5103070090,Nitish Srivastava,OpenAlex
+openalex:A5071983998,Ruslan R. Salakhutdinov,OpenAlex
+openalex:A5059179935,John Jumper,OpenAlex
+fallback:richard-evans,Richard Evans,Fallback
+openalex:A5062883663,Alexander Pritzel,OpenAlex
+openalex:A5101569668,Tim Green,OpenAlex
+openalex:A5004531184,Michael Figurnov,OpenAlex
+openalex:A5045981348,Olaf Ronneberger,OpenAlex
+openalex:A5079389977,Kathryn Tunyasuvunakool,OpenAlex
+openalex:A5113989875,Russ Bates,OpenAlex
+openalex:A5009567462,Augustin Žídek,OpenAlex
+openalex:A5030626083,Anna Potapenko,OpenAlex
+openalex:A5027154958,Alex Bridgland,OpenAlex
+openalex:A5067459456,Clemens Meyer,OpenAlex
+openalex:A5054576402,Simon Köhl,OpenAlex
+openalex:A5079907259,Andrew J. Ballard,OpenAlex
+openalex:A5135682396,Andrew Cowie,OpenAlex
+openalex:A5088601308,Bernardino Romera‐Paredes,OpenAlex
+openalex:A5051623730,Stanislav Nikolov,OpenAlex
+openalex:A5019154965,Rishub Jain,OpenAlex
+openalex:A5088186812,Jonas Adler,OpenAlex
+openalex:A5051168505,Trevor Back,OpenAlex
+openalex:A5050109164,Stig Petersen,OpenAlex
+openalex:A5009240058,David M. Reiman,OpenAlex
+openalex:A5046346579,Ellen Clancy,OpenAlex
+openalex:A5101779446,Michal Zielinski,OpenAlex
+openalex:A5019985343,Martin Steinegger,OpenAlex
+openalex:A5034531389,Michalina Pacholska,OpenAlex
+openalex:A5041605654,Tamas Berghammer,OpenAlex
+openalex:A5039464631,Sebastian W. Bodenstein,OpenAlex
+openalex:A5091771290,David Silver,OpenAlex
+openalex:A5003562101,Oriol Vinyals,OpenAlex
+openalex:A5079708487,Andrew W. Senior,OpenAlex
+openalex:A5090341705,Koray Kavukcuoglu,OpenAlex
+openalex:A5013834379,Pushmeet Kohli,OpenAlex
+openalex:A5005349213,Demis Hassabis,OpenAlex
+openalex:A5100349451,Ze Liu,OpenAlex
+openalex:A5102798361,Yutong Lin,OpenAlex
+openalex:A5101593662,Yue Cao,OpenAlex
+openalex:A5101976576,Han Hu,OpenAlex
+openalex:A5009248953,Yixuan Wei,OpenAlex
+fallback:zheng-zhang,Zheng Zhang,Fallback
+openalex:A5025114648,Stephen Ching-Feng Lin,OpenAlex
+openalex:A5101666011,Baining Guo,OpenAlex
+openalex:A5022811687,Olga Russakovsky,OpenAlex
+openalex:A5101542158,Jia Deng,OpenAlex
+openalex:A5100627109,Hao Su,OpenAlex
+openalex:A5060909587,Jonathan Krause,OpenAlex
+openalex:A5090158590,Sanjeev Satheesh,OpenAlex
+openalex:A5102331250,Sean Ma,OpenAlex
+openalex:A5011349177,Zhiheng Huang,OpenAlex
+openalex:A5009290031,Andrej Karpathy,OpenAlex
+openalex:A5104110845,Aditya Khosla,OpenAlex
+openalex:A5076189854,Michael S. Bernstein,OpenAlex
+openalex:A5104361813,Alexander C. Berg,OpenAlex
+openalex:A5100450462,Li Fei-Fei,OpenAlex
+openalex:A5087368991,Max Welling,OpenAlex
+openalex:A5025691113,Thomas Kipf,OpenAlex
+openalex:A5100680948,Sudhir Kumar,OpenAlex
+openalex:A5067791761,Glen Stecher,OpenAlex
+openalex:A5007823743,Koichiro Tamura,OpenAlex
+openalex:A5020917394,Tomáš Mikolov,OpenAlex
+openalex:A5078467158,Kai Chen,OpenAlex
+openalex:A5068955381,Greg S. Corrado,OpenAlex
+openalex:A5165940463,Jeffrey Dean,OpenAlex
+openalex:A5032800189,Sergey Ioffe,OpenAlex
+openalex:A5002183320,Christian Szegedy,OpenAlex
+openalex:A5019081674,Yinhan Liu,OpenAlex
+openalex:A5076248976,Myle Ott,OpenAlex
+openalex:A5165974875,Naman Goyal,OpenAlex
+openalex:A5006191011,Jingfei Du,OpenAlex
+openalex:A5165941756,Mandar Joshi,OpenAlex
+openalex:A5051064208,Danqi Chen,OpenAlex
+openalex:A5024311574,Omer Levy,OpenAlex
+openalex:A5004412943,Mike Lewis,OpenAlex
+openalex:A5067919401,Luke S. Zettlemoyer,OpenAlex
+openalex:A5091317839,Veselin Stoyanov,OpenAlex
+openalex:A5009037058,John Schulman,OpenAlex
+openalex:A5064092435,Filip Wolski,OpenAlex
+openalex:A5067512589,Oleg Klimov,OpenAlex
+openalex:A5068157871,Nitesh V. Chawla,OpenAlex
+openalex:A5019673624,Kevin W. Bowyer,OpenAlex
+openalex:A5000168449,Lawrence O'Higgins Hall,OpenAlex
+openalex:A5047122075,W. Philip Kegelmeyer,OpenAlex
+openalex:A5103230101,J. Edward Hu,OpenAlex
+openalex:A5101180037,Yelong Shen,OpenAlex
+openalex:A5058656827,Phillip Wallis,OpenAlex
+openalex:A5048981295,Zeyuan Allen-Zhu,OpenAlex
+openalex:A5101879892,Yuanzhi Li,OpenAlex
+openalex:A5047774607,Shean Wang,OpenAlex
+fallback:wang-lu,"Wang, Lu",Fallback
+fallback:chen-weizhu,"Chen, Weizhu",Fallback
+openalex:A5020427483,Jerome H. Friedman,OpenAlex
+openalex:A5078446912,Jason W. Wei,OpenAlex
+openalex:A5127857043,Xuezhi Wang,OpenAlex
+openalex:A5010575626,Dale Schuurmans,OpenAlex
+openalex:A5074322007,Maarten Bosma,OpenAlex
+openalex:A5018507768,Brian Ichter,OpenAlex
+openalex:A5100676785,Fei Xia,OpenAlex
+openalex:A5127820429,Ed H. Chi,OpenAlex
+openalex:A5088551093,Quoc Viet Le,OpenAlex
+openalex:A5061512999,Denny Zhou,OpenAlex
+openalex:A5018030478,D. E. Goldberg,OpenAlex
+openalex:A5022021439,Robin Rombach,OpenAlex
+openalex:A5056884402,Andreas Blattmann,OpenAlex
+openalex:A5110604175,Dominik Lorenz,OpenAlex
+openalex:A5159753604,Patrick Esser,OpenAlex
+openalex:A5084415727,Björn Ommer,OpenAlex
+openalex:A5100437924,Kai Chen,OpenAlex
+openalex:A5011889606,Jeff Dean,OpenAlex
+openalex:A5076173089,Mark B. Sandler,OpenAlex
+openalex:A5037015491,Andrew Howard,OpenAlex
+openalex:A5004780312,Menglong Zhu,OpenAlex
+openalex:A5113984302,Andrey Zhmoginov,OpenAlex
+openalex:A5103273466,Liang-Chieh Chen,OpenAlex
+openalex:A5077819827,Jeff Donahue,OpenAlex
+openalex:A5029105520,Trevor Darrell,OpenAlex
+openalex:A5001594573,Jitendra Malik,OpenAlex
+openalex:A5141624016,KJ Millman,OpenAlex
+fallback:david-cournapeau,David Cournapeau,Fallback
+openalex:A5141316454,J Taylor,OpenAlex
+openalex:A5057962218,Sebastian Berg,OpenAlex
+openalex:A5026709986,Matti Picus,OpenAlex
+openalex:A5070161680,Stephan Hoyer,OpenAlex
+openalex:A5031567163,M. H. van Kerkwijk,OpenAlex
+openalex:A5061246105,Allan Haldane,OpenAlex
+fallback:jaime-fernandez-del-rio,Jaime Fernández del Río,Fallback
+openalex:A5008226559,Mark Wiebe,OpenAlex
+fallback:pearu-peterson,Pearu Peterson,Fallback
+openalex:A5141371386,P Gérard-Marchant,OpenAlex
+fallback:kevin-sheppard,Kevin Sheppard,Fallback
+openalex:A5141455564,H Abbasi,OpenAlex
+fallback:christoph-gohlke,Christoph Gohlke,Fallback
+openalex:A5100427434,Bo Chen,OpenAlex
+openalex:A5087575930,Dmitry Kalenichenko,OpenAlex
+openalex:A5100415460,Weijun Wang,OpenAlex
+openalex:A5042151877,Tobias Weyand,OpenAlex
+openalex:A5011588154,Marco Andreetto,OpenAlex
+openalex:A5030402556,Hartwig Adam,OpenAlex
+openalex:A5112523012,David Alan Dickey,OpenAlex
+openalex:A5053114801,Wayne Arthur Fuller,OpenAlex
+openalex:A5050178056,Ilya Loshchilov,OpenAlex
+openalex:A5031002895,Frank Hutter,OpenAlex
+openalex:A5051388103,Jonathan K. Pritchard,OpenAlex
+openalex:A5036504609,Matthew Stephens,OpenAlex
+openalex:A5077722090,Peter Donnelly,OpenAlex
+openalex:A5110774377,Mingxing Tan,OpenAlex
+openalex:A5022822719,Paolo Giannozzi,OpenAlex
+openalex:A5016865358,Stefano Baroni,OpenAlex
+openalex:A5007613136,Nicola Bonini,OpenAlex
+openalex:A5001480237,Matteo Calandra,OpenAlex
+openalex:A5007841515,Roberto Car,OpenAlex
+openalex:A5029838099,Carlo Cavazzoni,OpenAlex
+openalex:A5006123131,Davide Ceresoli,OpenAlex
+openalex:A5019659358,G. Chiarotti,OpenAlex
+openalex:A5003673940,Matteo Cococcioni,OpenAlex
+openalex:A5086157705,Ismaïla Dabo,OpenAlex
+openalex:A5024485922,Andrea Dal Corso,OpenAlex
+openalex:A5030313940,Stefano de Gironcoli,OpenAlex
+openalex:A5001539080,Stefano Fabris,OpenAlex
+openalex:A5076721992,Guido Fratesi,OpenAlex
+openalex:A5029822603,Ralph Gebauer,OpenAlex
+openalex:A5049468136,Uwe Gerstmann,OpenAlex
+openalex:A5087078143,Christos Gougoussis,OpenAlex
+openalex:A5016251946,Anton Kokalj,OpenAlex
+openalex:A5016696647,Michele Lazzeri,OpenAlex
+openalex:A5016390582,Layla Martin‐Samos,OpenAlex
+openalex:A5005167296,Nicola Marzari,OpenAlex
+openalex:A5072105192,Francesco Mauri,OpenAlex
+openalex:A5090166730,Riccardo Mazzarello,OpenAlex
+openalex:A5039348366,Stefano Paolini,OpenAlex
+openalex:A5033544377,Alfredo Pasquarello,OpenAlex
+openalex:A5008894911,Lorenzo Paulatto,OpenAlex
+openalex:A5042147507,Carlo Sbraccia,OpenAlex
+openalex:A5068192508,Sandro Scandolo,OpenAlex
+openalex:A5084048014,Gabriele Sclauzero,OpenAlex
+openalex:A5026989187,Ari Paavo Seitsonen,OpenAlex
+openalex:A5082490820,Alexander Smogunov,OpenAlex
+openalex:A5026985550,Paolo Umari,OpenAlex
+openalex:A5020910604,Renata M. M. Wentzcovitch,OpenAlex
+openalex:A5103432521,Chih-Chung Chang,OpenAlex
+openalex:A5068223640,Chih‐Jen Lin,OpenAlex
+openalex:A5010465328,Dzmitry Bahdanau,OpenAlex
+openalex:A5091175785,Kyunghyun Cho,OpenAlex
+openalex:A5045077843,Colin Raffel,OpenAlex
+openalex:A5052454696,Adam Roberts,OpenAlex
+openalex:A5101561897,Katherine Lee,OpenAlex
+openalex:A5079540764,Sharan Narang,OpenAlex
+openalex:A5063203090,Michael S Matena,OpenAlex
+openalex:A5081567725,Yanqi Zhou,OpenAlex
+openalex:A5045547813,Wei Li,OpenAlex
+openalex:A5076683869,Peter J. Liu,OpenAlex
+openalex:A5045744709,Trevor J. Hastie,OpenAlex
+openalex:A5027340494,Robert John Tibshirani,OpenAlex
+openalex:A5026557666,Aaron Grattafiori,OpenAlex
+openalex:A5020152678,Abhimanyu Dubey,OpenAlex
+openalex:A5072575808,Abhinav Jauhri,OpenAlex
+openalex:A5166008008,Abhinav Pandey,OpenAlex
+openalex:A5006043629,Abhishek Kadian,OpenAlex
+openalex:A5166008170,Ahmad Al-Dahle,OpenAlex
+openalex:A5166008232,Aiesha Letman,OpenAlex
+openalex:A5020784139,Akhil Mathur,OpenAlex
+openalex:A5092506187,Alan Schelten,OpenAlex
+openalex:A5135325403,Alexander Vaughan,OpenAlex
+openalex:A5166007871,Amy Yang,OpenAlex
+openalex:A5083185771,Angela Fan,OpenAlex
+openalex:A5016769717,Anirudh Goyal,OpenAlex
+openalex:A5166007888,Anthony Hartshorn,OpenAlex
+openalex:A5166007895,Aobo Yang,OpenAlex
+openalex:A5166007902,Archi Mitra,OpenAlex
+openalex:A5120327477,Archie Sravankumar,OpenAlex
+openalex:A5166007915,Artem Korenev,OpenAlex
+openalex:A5166007922,Arthur Hinsvark,OpenAlex
+openalex:A5166007927,Arun Rao,OpenAlex
+openalex:A5166007935,Aston Zhang,OpenAlex
+openalex:A5104286740,Aurelien Rodriguez,OpenAlex
+openalex:A5166007946,Austen Gregerson,OpenAlex
+openalex:A5095762048,Ava Spataru,OpenAlex
+openalex:A5048065823,Baptiste Rozière,OpenAlex
+openalex:A5166007971,Bethany Biron,OpenAlex
+openalex:A5033021890,Binh Tang,OpenAlex
+openalex:A5051670362,Bobbie Chern,OpenAlex
+openalex:A5024428666,Charlotte Caucheteux,OpenAlex
+openalex:A5166008000,Chaya Nayak,OpenAlex
+openalex:A5109758420,Chloe Bi,OpenAlex
+openalex:A5166008017,Chris Marra,OpenAlex
+openalex:A5040531985,Chris McConnell,OpenAlex
+openalex:A5166008031,Christian Keller,OpenAlex
+openalex:A5049165245,Christophe Touret,OpenAlex
+openalex:A5101579713,Chunyang Wu,OpenAlex
+openalex:A5165944352,Corinne Wong,OpenAlex
+openalex:A5079611849,Cristian Canton Ferrer,OpenAlex
+openalex:A5093470850,Cyrus Nikolaidis,OpenAlex
+openalex:A5033594314,Damien Allonsius,OpenAlex
+openalex:A5166008089,Daniel Song,OpenAlex
+openalex:A5159116804,Danielle Pintz,OpenAlex
+openalex:A5166008104,Danny Livshits,OpenAlex
+openalex:A5166008113,Danny Wyatt,OpenAlex
+openalex:A5060413371,David Esiobu,OpenAlex
+openalex:A5166008127,Dhruv Choudhary,OpenAlex
+openalex:A5068664439,Dhruv Kumar Mahajan,OpenAlex
+openalex:A5061696723,Diego García-Olano,OpenAlex
+openalex:A5166008151,Diego Perino,OpenAlex
+openalex:A5018069499,Dieuwke Hupkes,OpenAlex
+openalex:A5166008171,Egor Lakomkin,OpenAlex
+openalex:A5076974550,Ehab A. AlBadawy,OpenAlex
+openalex:A5166008188,Elina Lobanova,OpenAlex
+openalex:A5166008199,Emily Dinan,OpenAlex
+openalex:A5159129246,Eric Michael Smith,OpenAlex
+openalex:A5038939197,Filip Radenović,OpenAlex
+openalex:A5113551755,Francisco Guzmán,OpenAlex
+openalex:A5166008230,Frank Zhang,OpenAlex
+openalex:A5041907084,Gabriel Synnaeve,OpenAlex
+openalex:A5166008231,Gabrielle Lee,OpenAlex
+openalex:A5166008233,Georgia Lewis Anderson,OpenAlex
+openalex:A5166008234,Govind Thattai,OpenAlex
+openalex:A5166008235,Graeme Nail,OpenAlex
+openalex:A5042339093,Grégoire Mialon,OpenAlex
+openalex:A5101768740,Guan Pang,OpenAlex
+openalex:A5166008236,Guillem Cucurell,OpenAlex
+openalex:A5166008237,Hailey Nguyen,OpenAlex
+openalex:A5058639753,Hannah Korevaar,OpenAlex
+openalex:A5166008238,Hu Xu,OpenAlex
+openalex:A5032644449,Hugo Touvron,OpenAlex
+openalex:A5166008239,Iliyan Zarov,OpenAlex
+openalex:A5051152384,Imanol Arrieta-Ibarra,OpenAlex
+openalex:A5112615531,Isabel M. Kloumann,OpenAlex
+openalex:A5000623592,Ishan Misra,OpenAlex
+openalex:A5166008240,Ivan Evtimov,OpenAlex
+openalex:A5166008241,Jack Zhang,OpenAlex
+openalex:A5166008242,Jade Copet,OpenAlex
+openalex:A5166008243,Jaewon Lee,OpenAlex
+openalex:A5033089191,Jan Laurens Geffert,OpenAlex
+openalex:A5166008244,Jana Vranes,OpenAlex
+openalex:A5166008245,Jason Park,OpenAlex
+openalex:A5074237839,Jay Mahadeokar,OpenAlex
+openalex:A5166008246,Jeet Shah,OpenAlex
+openalex:A5166008247,Jelmer van der Linde,OpenAlex
+openalex:A5166008248,Jennifer Billock,OpenAlex
+openalex:A5166008249,Jenny Hong,OpenAlex
+openalex:A5166008250,Jenya Lee,OpenAlex
+openalex:A5166008251,Jeremy Fu,OpenAlex
+openalex:A5111524272,Jianfeng Chi,OpenAlex
+openalex:A5165945168,Jianyu Huang,OpenAlex
+openalex:A5166008252,Jiawen Liu,OpenAlex
+openalex:A5165945169,Jie Wang,OpenAlex
+openalex:A5166008253,Jiecao Yu,OpenAlex
+openalex:A5072736125,Joanna Bitton,OpenAlex
+openalex:A5009359125,Joe Spisak,OpenAlex
+openalex:A5101876582,Jongsoo Park,OpenAlex
+openalex:A5055827552,Joseph Rocca,OpenAlex
+openalex:A5166008254,Joshua Johnstun,OpenAlex
+openalex:A5055990462,Joshua Saxe,OpenAlex
+openalex:A5166008255,Junteng Jia,OpenAlex
+openalex:A5068949174,Long Ouyang,OpenAlex
+openalex:A5127859290,Jeffrey Wu,OpenAlex
+openalex:A5146717563,Xu Jiang,OpenAlex
+openalex:A5153264783,Diogo Almeida,OpenAlex
+openalex:A5022076965,Carroll L. Wainwright,OpenAlex
+openalex:A5127830032,Chong Zhang,OpenAlex
+openalex:A5151386717,Katarina Slama,OpenAlex
+openalex:A5031013142,Alex Ray,OpenAlex
+openalex:A5150400279,Jacob Hilton,OpenAlex
+openalex:A5011207305,Fraser Kelton,OpenAlex
+openalex:A5127806464,Luke Miller,OpenAlex
+openalex:A5011719782,Maddie Simens,OpenAlex
+openalex:A5010674841,Peter Welinder,OpenAlex
+openalex:A5037736834,Paul F. Christiano,OpenAlex
+openalex:A5090592321,Jan Leike,OpenAlex
+openalex:A5004295653,Ryan Lowe,OpenAlex
+openalex:A5026923999,Mourad Ouzzani,OpenAlex
+openalex:A5048380144,Hossam M. Hammady,OpenAlex
+openalex:A5045912789,Zbys Fedorowicz,OpenAlex
+openalex:A5089912733,Ahmed K. Elmagarmid,OpenAlex
+openalex:A5063377058,Patrick Lewis,OpenAlex
+openalex:A5091112967,Ethan Perez,OpenAlex
+openalex:A5055847471,Aleksandra Piktus,OpenAlex
+openalex:A5093091829,Fabio Petroni,OpenAlex
+openalex:A5032508066,Vladimir Karpukhin,OpenAlex
+openalex:A5075834790,Naman Goyal,OpenAlex
+openalex:A5004147468,Heinrich Küttler,OpenAlex
+openalex:A5066873932,Wen-tau Yih,OpenAlex
+openalex:A5079315903,Tim Rocktäschel,OpenAlex
+openalex:A5101404695,Sebastian Riedel,OpenAlex
+openalex:A5016956470,Douwe Kiela,OpenAlex
+openalex:A5054380367,Donna Jeanne Haraway,OpenAlex
+openalex:A5090457109,Thibaut Lavril,OpenAlex
+openalex:A5007815326,Gautier Izacard,OpenAlex
+openalex:A5033356379,Xavier Martinet,OpenAlex
+openalex:A5050998809,Marie-Anne Lachaux,OpenAlex
+openalex:A5084553837,Timothée Lacroix,OpenAlex
+openalex:A5048121353,Eric Hambro,OpenAlex
+openalex:A5165994055,Faisal Azhar,OpenAlex
+openalex:A5107859338,Armand Joulin,OpenAlex
+openalex:A5069316249,Édouard Grave,OpenAlex
+openalex:A5054371148,Guillaume Lample,OpenAlex
+openalex:A5019726734,Marco Túlio Ribeiro,OpenAlex
+openalex:A5005779128,Sameer Singh,OpenAlex
+openalex:A5012536010,Maziar Raissi,OpenAlex
+openalex:A5002562845,Paris G. Perdikaris,OpenAlex
+openalex:A5009658255,George Em Karniadakis,OpenAlex
+openalex:A5040311844,H. Brendan McMahan,OpenAlex
+openalex:A5080901995,Eider B. Moore,OpenAlex
+openalex:A5071710055,Daniel Ramage,OpenAlex
+openalex:A5031761219,Seth Hampson,OpenAlex
+openalex:A5044698998,Blaise Agüera y Arcas,OpenAlex
+openalex:A5079208483,Nees Jan van Eck,OpenAlex
+openalex:A5027467000,Ludo Waltman,OpenAlex
+openalex:A5108711177,Carl Edward Rasmussen,OpenAlex
+openalex:A5080713659,Christopher K. I. Williams,OpenAlex
+openalex:A5102883508,Jun-Yan Zhu,OpenAlex
+openalex:A5100643662,Taesung Park,OpenAlex
+openalex:A5017456911,Phillip Isola,OpenAlex
+openalex:A5077436220,Alexei A. Efros,OpenAlex
+openalex:A5027752201,Hannah Snyder,OpenAlex
+openalex:A5082984558,Sinno Jialin Pan,OpenAlex
+openalex:A5100636286,Qiang Yang,OpenAlex
+openalex:A5039764415,Tom E. Fawcett,OpenAlex
+openalex:A5057127344,Bart van Merriënboer,OpenAlex
+openalex:A5041145688,Çağlar Gülçehre,OpenAlex
+openalex:A5079465565,Fethi Bougares,OpenAlex
+openalex:A5015857371,Holger Schwenk,OpenAlex
+openalex:A5008135470,Peter Langfelder,OpenAlex
+openalex:A5000192581,Steve Horvath,OpenAlex
+openalex:A5029981206,Nicolas Carion,OpenAlex
+openalex:A5084360449,Nicolas Usunier,OpenAlex
+openalex:A5163339799,Alexander Kirillov,OpenAlex
+openalex:A5002668762,Sergey Zagoruyko,OpenAlex
+openalex:A5110271944,J. R. Quinlan,OpenAlex
+openalex:A5019171397,Dick P. Dee,OpenAlex
+openalex:A5059712250,Sakari M. Uppala,OpenAlex
+openalex:A5086244205,A. J. Simmons,OpenAlex
+openalex:A5025954456,Paul Berrisford,OpenAlex
+openalex:A5006477339,Paul Poli,OpenAlex
+fallback:s-kobayashi,S. Kobayashi,Fallback
+openalex:A5058313508,Ulf Andrae,OpenAlex
+openalex:A5025245190,Magdalena Balmaseda,OpenAlex
+openalex:A5021304034,Gianpaolo Balsamo,OpenAlex
+openalex:A5063590572,Péter Bauer,OpenAlex
+openalex:A5005317955,Peter Bechtold,OpenAlex
+openalex:A5055141479,Anton C. M. Beljaars,OpenAlex
+openalex:A5089893731,Leo van de Berg,OpenAlex
+openalex:A5038545789,Jean‐Raymond Bidlot,OpenAlex
+openalex:A5066723581,Niels Bormann,OpenAlex
+openalex:A5045522187,Claire Delsol,OpenAlex
+openalex:A5020478929,Rossana Dragani,OpenAlex
+openalex:A5101728847,Manuel Fuentes,OpenAlex
+openalex:A5022496698,Alan Geer,OpenAlex
+openalex:A5052469447,Leo Haimberger,OpenAlex
+openalex:A5027951850,Sean B. Healy,OpenAlex
+openalex:A5051170302,Hans Hersbach,OpenAlex
+openalex:A5033708738,Elías Valur Hólm,OpenAlex
+openalex:A5077553041,Lars Isaksen,OpenAlex
+openalex:A5070479555,Per W. Kållberg,OpenAlex
+openalex:A5070440991,Martin Köhler,OpenAlex
+openalex:A5039540503,Marco Matricardi,OpenAlex
+openalex:A5068060699,Anthony P. McNally,OpenAlex
+openalex:A5089650299,Beatriz M. Monge-Sanz,OpenAlex
+openalex:A5112515733,Jean‐Jacques Morcrette,OpenAlex
+openalex:A5007747377,Byoung-Kwon Park,OpenAlex
+openalex:A5088422081,Carole Peubey,OpenAlex
+openalex:A5056408351,Patricia de Rosnay,OpenAlex
+openalex:A5009335676,Christina Tavolato,OpenAlex
+openalex:A5019775443,Jean‐Noël Thépaut,OpenAlex
+openalex:A5049168910,Frédéric Vitart,OpenAlex
+openalex:A5004271128,Ian J. Goodfellow,OpenAlex
+openalex:A5032356827,Jonathon Shlens,OpenAlex
+openalex:A5014309302,Evan K Bolyen,OpenAlex
+openalex:A5045260328,Jai Ram Rideout,OpenAlex
+openalex:A5044141437,Matthew R. Dillon,OpenAlex
+openalex:A5000165682,Nicholas A. Bokulich,OpenAlex
+openalex:A5012823292,Christian C. Abnet,OpenAlex
+openalex:A5058766687,Gabriel A. Al‐Ghalith,OpenAlex
+openalex:A5013626144,Harriet Alexander,OpenAlex
+openalex:A5091119492,Eric J. Alm,OpenAlex
+openalex:A5058914957,Manimozhiyan Arumugam,OpenAlex
+openalex:A5023870348,Francesco Asnicar,OpenAlex
+openalex:A5100630907,Yang Bai,OpenAlex
+openalex:A5068812632,Jordan E. Bisanz,OpenAlex
+openalex:A5066967353,Kyle L. Bittinger,OpenAlex
+openalex:A5051319454,Asker Daniel Brejnrod,OpenAlex
+openalex:A5000856048,Colin Joseph Brislawn,OpenAlex
+openalex:A5036229691,C. Titus Brown,OpenAlex
+openalex:A5027561072,Benjamin J. Callahan,OpenAlex
+openalex:A5012057261,Andrés Mauricio Caraballo‐Rodríguez,OpenAlex
+openalex:A5104274724,John Chase,OpenAlex
+openalex:A5012356079,Emily K. Cope,OpenAlex
+openalex:A5063348766,Ricardo Roberto da Silva,OpenAlex
+openalex:A5004117093,Christian Diener,OpenAlex
+openalex:A5082720301,Pieter C. Dorrestein,OpenAlex
+openalex:A5001579116,Gavin M. Douglas,OpenAlex
+openalex:A5021434656,Daniel M. Durall,OpenAlex
+openalex:A5078594398,Claire Duvallet,OpenAlex
+openalex:A5081796051,Christian F. Edwardson,OpenAlex
+openalex:A5010086188,Madeleine Ernst,OpenAlex
+openalex:A5049341324,Mehrbod Estaki,OpenAlex
+openalex:A5023589584,Jennifer Fouquier,OpenAlex
+openalex:A5032648643,Julia M. Gauglitz,OpenAlex
+openalex:A5064118261,Sean M. Gibbons,OpenAlex
+openalex:A5037837504,Deanna Lynn Gibson,OpenAlex
+openalex:A5101532298,Antonio González,OpenAlex
+openalex:A5000991724,Kestrel Gorlick,OpenAlex
+openalex:A5021380321,Jiarong Guo,OpenAlex
+openalex:A5063135788,Benjamin M. Hillmann,OpenAlex
+openalex:A5003674456,Susan P. Holmes,OpenAlex
+openalex:A5072721379,Hannes Holste,OpenAlex
+openalex:A5008844345,Curtis Huttenhower,OpenAlex
+openalex:A5091335490,Gavin A. Huttley,OpenAlex
+fallback:stefan-janssen,Stefan Janssen,Fallback
+openalex:A5084397587,Alan K. Jarmusch,OpenAlex
+openalex:A5066665482,Lingjing Jiang,OpenAlex
+openalex:A5069233200,Benjamin D. Kaehler,OpenAlex
+openalex:A5024849145,Kyo Bin Kang,OpenAlex
+openalex:A5043637496,Christopher R. Keefe,OpenAlex
+openalex:A5045601734,Paul S. Keim,OpenAlex
+openalex:A5049973896,Scott T. Kelley,OpenAlex
+openalex:A5082358375,Dan Knights,OpenAlex
+openalex:A5046633037,Irina Koester,OpenAlex
+openalex:A5084827722,Tomasz Kościółek,OpenAlex
+openalex:A5089511913,Jorden Kreps,OpenAlex
+openalex:A5061354858,Morgan G. I. Langille,OpenAlex
+openalex:A5003368129,Joslynn S. Lee,OpenAlex
+openalex:A5066589732,Ruth E. Ley,OpenAlex
+openalex:A5100765918,Yongxin Liu,OpenAlex
+openalex:A5047818038,Erikka Loftfield,OpenAlex
+openalex:A5086938254,Catherine Lozupone,OpenAlex
+openalex:A5090166556,Massoud Maher,OpenAlex
+openalex:A5009540046,Clarisse A. Marotz,OpenAlex
+openalex:A5022081563,Bryan D Martin,OpenAlex
+openalex:A5022461817,Daniel T. McDonald,OpenAlex
+openalex:A5055202207,Lauren J. McIver,OpenAlex
+openalex:A5011189475,Alexey V. Melnik,OpenAlex
+openalex:A5081142594,Jessica L. Metcalf,OpenAlex
+openalex:A5091486856,Sydney Morgan,OpenAlex
+openalex:A5039009666,Jamie T. Morton,OpenAlex
+openalex:A5015750563,Ahmad Turan Naimey,OpenAlex
+openalex:A5007031983,Jose Antonio Navas-Molina,OpenAlex
+openalex:A5081815233,Louis-Félix Nothias-Scaglia,OpenAlex
+openalex:A5090259722,Stephanie B. Orchanian,OpenAlex
+openalex:A5019273406,Talima Pearson,OpenAlex
+openalex:A5017863068,Samuel L Peoples,OpenAlex
+openalex:A5012059205,Daniel Petras,OpenAlex
+openalex:A5034532474,Mary Lai Preuss,OpenAlex
+openalex:A5003436229,Elmar Pruesse,OpenAlex
+openalex:A5009625579,Lasse Buur Rasmussen,OpenAlex
+openalex:A5085522942,Adam R. Rivers,OpenAlex
+openalex:A5028011279,Michael Scott Robeson,OpenAlex
+openalex:A5068955749,Patrick Rosenthal,OpenAlex
+openalex:A5068576885,Nicola Segata,OpenAlex
+fallback:michael-shaffer,Michael Shaffer,Fallback
+openalex:A5073261976,Arron Shiffer,OpenAlex
+openalex:A5084125220,Rashmi Sinha,OpenAlex
+openalex:A5007034049,Se Jin Song,OpenAlex
+openalex:A5045792442,John R. Spear,OpenAlex
+openalex:A5005856984,Austin D.-E. Swafford,OpenAlex
+openalex:A5010836192,Luke Thompson,OpenAlex
+openalex:A5058418462,Pedro J. Torres,OpenAlex
+fallback:pauline-trinh,Pauline Trinh,Fallback
+openalex:A5060283036,Anupriya Tripathi,OpenAlex
+openalex:A5079232459,Peter James Turnbaugh,OpenAlex
+openalex:A5003179870,Sabah Ul-Hasan,OpenAlex
+openalex:A5075156076,Justin J. J. van der Hooft,OpenAlex
+openalex:A5086305028,Fernando Vargas,OpenAlex
+openalex:A5024143614,Yoshiki Vázquez‐Baeza,OpenAlex
+openalex:A5080956415,Emily Vogtmann,OpenAlex
+openalex:A5072785379,Max von Hippel,OpenAlex
+openalex:A5025148058,William Anton Walters,OpenAlex
+openalex:A5034294456,George Papandreou,OpenAlex
+openalex:A5077035803,Iasonas Kokkinos,OpenAlex
+openalex:A5002713363,Kevin P. Murphy,OpenAlex
+openalex:A5086706224,Alan Yuille,OpenAlex
+openalex:A5110592354,Nils Reimers,OpenAlex
+openalex:A5027450194,Iryna Gurevych,OpenAlex
+openalex:A5008869927,Petar Veličković,OpenAlex
+openalex:A5064868620,Arantxa Casanova,OpenAlex
+openalex:A5056748708,Píetro Lió,OpenAlex
+openalex:A5069420168,Guillem Cucurull,OpenAlex
+openalex:A5080039924,Adriana Romero,OpenAlex
+openalex:A5004542284,William L. Hamilton,OpenAlex
+openalex:A5078337825,Rex Ying,OpenAlex
+openalex:A5091272738,Jure Leskovec,OpenAlex
+openalex:A5165942853,Louis Martin,OpenAlex
+openalex:A5165996958,Kevin Stone,OpenAlex
+openalex:A5165996960,Peter Albert,OpenAlex
+openalex:A5081831578,Amjad Almahairi,OpenAlex
+openalex:A5092506189,Yasmine Babaei,OpenAlex
+openalex:A5092506191,Nikolay Bashlykov,OpenAlex
+openalex:A5008979133,Soumya Batra,OpenAlex
+openalex:A5028858668,Prajjwal Bhargava,OpenAlex
+openalex:A5065321401,Shruti Bhosale,OpenAlex
+openalex:A5092506185,Dan Bikel,OpenAlex
+openalex:A5112963469,Lukas Blecher,OpenAlex
+openalex:A5076843841,Moya Chen,OpenAlex
+openalex:A5026363324,Jude Fernandes,OpenAlex
+openalex:A5111279824,Jeremy Fu,OpenAlex
+openalex:A5108399988,Wenyin Fu,OpenAlex
+openalex:A5165996957,Brian Fuller,OpenAlex
+openalex:A5024347376,Cynthia Gao,OpenAlex
+openalex:A5035752789,Vedanuj Goswami,OpenAlex
+openalex:A5165996959,Anthony Hartshorn,OpenAlex
+openalex:A5080012348,Saghar Hosseini,OpenAlex
+openalex:A5165945167,Rui Hou,OpenAlex
+openalex:A5071606441,Hakan Inan,OpenAlex
+openalex:A5008270789,Marcin Kardas,OpenAlex
+openalex:A5081114983,Viktor Kerkez,OpenAlex
+openalex:A5054253075,Madian Khabsa,OpenAlex
+openalex:A5113256072,Artem Korenev,OpenAlex
+openalex:A5051808640,Punit Singh Koura,OpenAlex
+openalex:A5104145657,Jenya Lee,OpenAlex
+openalex:A5005549348,Diana Liskovich,OpenAlex
+openalex:A5027861933,Yinghai Lu,OpenAlex
+openalex:A5012370787,Yuning Mao,OpenAlex
+openalex:A5052408504,Todor Mihaylov,OpenAlex
+openalex:A5165996961,Pushkar Mishra,OpenAlex
+openalex:A5041560478,Igor Molybog,OpenAlex
+openalex:A5102506185,Yixin Nie,OpenAlex
+openalex:A5165996962,Andrew Poulton,OpenAlex
+openalex:A5082867662,Jeremy Reizenstein,OpenAlex
+openalex:A5035660188,Rashi Rungta,OpenAlex
+openalex:A5092506186,Kalyan Saladi,OpenAlex
+openalex:A5000326689,Ruan Silva,OpenAlex
+openalex:A5165996963,Eric Michael Smith,OpenAlex
+openalex:A5102536560,Ranjan Subramanian,OpenAlex
+openalex:A5104238116,Xiaoqing Ellen Tan,OpenAlex
+openalex:A5110082245,Ross Taylor,OpenAlex
+openalex:A5062696000,Adina Williams,OpenAlex
+openalex:A5092506188,Jian Xiang Kuan,OpenAlex
+openalex:A5048354069,Puxin Xu,OpenAlex
+openalex:A5103256595,Zheng Tao Yan,OpenAlex
+openalex:A5134971971,Iliyan Zarov,OpenAlex
+openalex:A5100424317,Yuchen Zhang,OpenAlex
+openalex:A5024510591,Melanie Kambadur,OpenAlex
+openalex:A5080857815,Robert Stojnic,OpenAlex
+openalex:A5016113002,Sergey Edunov,OpenAlex
+openalex:A5089419558,Thomas Scialom,OpenAlex
+openalex:A5028179581,Alexey Bochkovskiy,OpenAlex
+openalex:A5072470661,Chien-Yao Wang,OpenAlex
+openalex:A5108538229,Hong-Yuan Mark Liao,OpenAlex
+openalex:A5006455453,Yukun Zhu,OpenAlex
+openalex:A5048629871,Florian Schroff,OpenAlex
+openalex:A5061200287,Guolin Ke,OpenAlex
+openalex:A5101704281,Qi Meng,OpenAlex
+openalex:A5007444897,Thomas Finley,OpenAlex
+openalex:A5074676968,Taifeng Wang,OpenAlex
+openalex:A5100344522,Wei Chen,OpenAlex
+openalex:A5080903368,Weidong Ma,OpenAlex
+openalex:A5068656698,Qiwei Ye,OpenAlex
+openalex:A5101884287,Tie‐Yan Liu,OpenAlex
+openalex:A5100362465,Xiangyu Zhang,OpenAlex
+openalex:A5079252402,Hui Zou,OpenAlex
+openalex:A5054253972,Mark Everingham,OpenAlex
+openalex:A5001254143,Luc Van Gool,OpenAlex
+openalex:A5052703810,John Michael Winn,OpenAlex
+openalex:A5057678172,Andrew Zisserman,OpenAlex
+openalex:A5071172037,Jürgen Schmidhuber,OpenAlex
+openalex:A5109387322,Martín Abadi,OpenAlex
+openalex:A5110193634,Paul R. Barham,OpenAlex
+openalex:A5165965890,Jianmin Chen,OpenAlex
+openalex:A5100715421,Zhifeng Chen,OpenAlex
+openalex:A5068599616,Andy Davis,OpenAlex
+openalex:A5165953022,Jeffrey Dean,OpenAlex
+openalex:A5004386681,Matthieu Devin,OpenAlex
+openalex:A5012998255,Sanjay Ghemawat,OpenAlex
+openalex:A5029611587,Geoffrey Irving,OpenAlex
+openalex:A5089543053,Michael Isard,OpenAlex
+openalex:A5000650022,Manjunath Kudlur,OpenAlex
+openalex:A5009510257,Josh Levenberg,OpenAlex
+openalex:A5024140027,Rajat Monga,OpenAlex
+openalex:A5063771762,Sherry Moore,OpenAlex
+openalex:A5067335143,Derek Gordon Murray,OpenAlex
+openalex:A5165940387,Paul Tucker,OpenAlex
+openalex:A5004650249,Vijay Vasudevan,OpenAlex
+openalex:A5014405928,Pete Warden,OpenAlex
+openalex:A5080764662,Martin Wicke,OpenAlex
+openalex:A5104075606,Yuan Yu,OpenAlex
+openalex:A5102988664,Xiaoqiang Zheng,OpenAlex
+openalex:A5091500375,Seyedali Mirjalili,OpenAlex
+openalex:A5071437793,Seyed Mohammad Mirjalili,OpenAlex
+openalex:A5063313173,Andrew Lewis,OpenAlex
+openalex:A5011176205,Stephen P. Boyd,OpenAlex
+openalex:A5076583746,Neal Parikh,OpenAlex
+openalex:A5059765988,Eric Chu,OpenAlex
+openalex:A5090240624,Borja Peleato,OpenAlex
+openalex:A5015859697,Jonathan Eckstein,OpenAlex
+openalex:A5112608251,Aaron C. Courville,OpenAlex
